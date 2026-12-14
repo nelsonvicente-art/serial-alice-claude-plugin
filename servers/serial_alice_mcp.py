@@ -11,7 +11,7 @@ import sys
 import urllib.error
 import urllib.request
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 API = os.environ.get("SERIAL_ALICE_API", "https://api.serialalice.pt").rstrip("/")
 CERT_ID = re.compile(r"^sa-[0-9a-f]{32}$")
 USER_AGENT = f"serial-alice-claude-plugin/{VERSION}"
@@ -100,6 +100,14 @@ def verify_certificate(certificate_id):
     ev = cert.get("evaluation")
     if isinstance(ev, dict) and ev.get("verdict"):
         spec = (cert.get("experiment") or {}).get("spec") or {}
+        strength = ev.get("evidence_strength") or {}
+        if not out["trust"]["trust_posture"]:
+            out["trust"] = {
+                "trust_tier": ", ".join(strength.get("trust_tiers") or []) or None,
+                "trust_posture": strength.get("weakest_posture"),
+                "claim_types": strength.get("claim_types"),
+                "source": "weakest repetition (evaluation.evidence_strength)",
+            }
         out["experiment"] = {
             "title": spec.get("title"),
             "verdict": ev.get("verdict"),

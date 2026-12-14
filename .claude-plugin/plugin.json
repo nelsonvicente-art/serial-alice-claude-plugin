@@ -1,7 +1,7 @@
 {
   "name": "serial-alice",
   "displayName": "Serial Alice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Verify Serial Alice energy certificates for AI workloads: signatures, public log, Polygon anchor, and what each certificate claims and does not claim.",
   "author": {
     "name": "Serial Alice",
