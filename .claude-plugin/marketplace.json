@@ -1,0 +1,15 @@
+{
+  "name": "serial-alice",
+  "description": "Serial Alice plugins for Claude: verify energy certificates for AI workloads.",
+  "owner": {
+    "name": "Serial Alice",
+    "url": "https://serialalice.pt"
+  },
+  "plugins": [
+    {
+      "name": "serial-alice",
+      "source": "./",
+      "description": "Verify Serial Alice energy certificates for AI workloads: signatures, public log, Polygon anchor, and what each certificate claims and does not claim."
+    }
+  ]
+}

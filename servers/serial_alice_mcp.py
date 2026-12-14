@@ -11,7 +11,7 @@ import sys
 import urllib.error
 import urllib.request
 
-VERSION = "0.1.1"
+VERSION = "0.1.2"
 API = os.environ.get("SERIAL_ALICE_API", "https://api.serialalice.pt").rstrip("/")
 CERT_ID = re.compile(r"^sa-[0-9a-f]{32}$")
 USER_AGENT = f"serial-alice-claude-plugin/{VERSION}"

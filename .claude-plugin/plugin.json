@@ -1,13 +1,18 @@
 {
   "name": "serial-alice",
   "displayName": "Serial Alice",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Verify Serial Alice energy certificates for AI workloads: signatures, public log, Polygon anchor, and what each certificate claims and does not claim.",
   "author": {
     "name": "Serial Alice",
     "url": "https://serialalice.pt"
   },
   "homepage": "https://serialalice.pt",
+  "repository": "https://github.com/nelsonvicente-art/serial-alice-claude-plugin",
   "license": "Apache-2.0",
-  "keywords": ["energy", "sustainability", "verification", "attestation", "gpu", "certificates"]
+  "keywords": ["energy", "sustainability", "verification", "attestation", "gpu", "certificates"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/nelsonvicente-art/serial-alice-claude-plugin#readme",
+  "supportUrl": "https://github.com/nelsonvicente-art/serial-alice-claude-plugin/issues",
+  "privacyPolicyUrl": "https://serialalice.pt/privacy"
 }

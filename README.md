@@ -20,6 +20,14 @@ Serial Alice issues signed certificates for the energy used by AI workloads on G
 
 - Claude Code (or Claude Cowork running on your computer), and Python 3.10 or newer available as `python3`.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install serial-alice --marketplace nelsonvicente-art/serial-alice-claude-plugin
+```
+
 ## Try it
 
 Ask Claude: "Verify the Serial Alice certificate sa-3876e944848e46619273269a5577f7b9 and tell me what it proves."
