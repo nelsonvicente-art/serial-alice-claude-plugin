@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "serial-alice": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/serial_alice_mcp.py"]
+    }
+  }
+}
